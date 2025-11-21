@@ -1,0 +1,8 @@
+metric,value
+cycle_count,0,000000
+max_jerk,71,926551
+avg_jerk,1,469837
+rms_acceleration,5,721216
+brake_force_variance,0,015075
+stopping_distance,84,557694
+stopping_time,5,310000
